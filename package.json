@@ -1,0 +1,26 @@
+{
+  "name": "developer-toolbox-data",
+  "displayName": "Developer Toolbox Data",
+  "version": "1.0.0",
+  "description": "20 read-only developer reference tools for AI agents: crates.io, Debian, CTAN, Docker Hub, Crossref, MITRE CWE, DNS-over-HTTPS, deps.dev, DefiLlama, dev.to, Discourse Meta, Datamuse, programming jokes and Dog CEO. Hosted remote MCP server on MCPize, Free 50 calls/mo, Pro $9/1,636 calls, Business $29/5,272 calls.",
+  "homepage": "https://mcpize.com/mcp/developer-toolbox-data",
+  "repository": "https://github.com/benthepythondev00/developer-toolbox-data",
+  "author": {
+    "name": "benthepythondev",
+    "url": "https://github.com/benthepythondev00"
+  },
+  "keywords": [
+    "developer tools",
+    "package registry",
+    "crates.io",
+    "debian packages",
+    "ctan",
+    "docker hub",
+    "crossref",
+    "mitre cwe",
+    "dns lookup",
+    "deps.dev",
+    "defillama",
+    "remote mcp"
+  ]
+}
