@@ -103,7 +103,7 @@ Reference and community data:
 ## Limits
 
 - Every call returns at most 20 rows.
-- Datamuse returns at most 5 words for its means-like query, a CWE lookup returns one weakness, and Docker Hub official images are a fixed library list. Other tools cap list inputs at 10 to 20 items and return up to 20 rows.
+- Datamuse returns at most 5 words for its means-like query, a CWE lookup returns one weakness, `search_dockerhub_images` accepts up to 10 search terms, and Docker Hub official images are a fixed library list. Every tool returns at most 20 rows.
 - Each call runs the source Actor on our account at call time. Results are current snapshots and no history is kept between calls.
 - Values use the source's own formats. Fields a source does not publish can be null.
 - Upstream failures return a tool error with the HTTP status. No result is cached or reused across subscribers.

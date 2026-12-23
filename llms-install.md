@@ -118,7 +118,7 @@ Reference and community data:
 ## Limits
 
 - Every call returns at most 20 rows.
-- `search_datamuse_words` returns at most 5 words for its means-like query, `lookup_cwe_weakness` returns one weakness, and `list_dockerhub_official_images` returns the fixed official library list. Other tools cap list inputs at 10 to 20 items and return up to 20 rows.
+- `search_datamuse_words` returns at most 5 words for its means-like query, `lookup_cwe_weakness` returns one weakness, `search_dockerhub_images` accepts up to 10 search terms, and `list_dockerhub_official_images` returns the fixed official library list. Every tool returns at most 20 rows.
 - One tool call counts as 1 MCPize subscription call, regardless of batch size within the cap.
 - Each call runs the source Actor on our account at call time. Results are current snapshots and no history is kept between calls.
 - Values use the source's own formats. Fields a source does not publish can be null.
